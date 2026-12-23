@@ -13,7 +13,7 @@
   },
   {
     "id": 19,
-    "active": true,
+    "active": false,
     "title": "Closed For Thanksgiving",
     "html": "<p>We are closed all day Nov 26, 2026.</p>\n<p>Best regards,</p>\n<p>— <em>Zien Hong Management</em></p>\n"
   },
@@ -22,5 +22,11 @@
     "active": false,
     "title": "Holidays 2025",
     "html": "<p>We are open on Christmas Eve and Christmas Day from 12pm to 10pm.</p>\n<p>We are open on New Years Eve and New Years Day from 12pm to 10pm.</p>\n<p>We are not accepting reservations for these days.</p>\n<p>Thank you for your continued patronage.</p>\n<p>— <em>Zien Hong Management</em></p>\n"
+  },
+  {
+    "id": 21,
+    "active": true,
+    "title": "Holidays 2026",
+    "html": "<p>We are open on Christmas Eve and Christmas Day from 12pm to 10pm.</p>\n<p>We are not accepting reservations for these days.</p>\n<p>Thank you for your continued patronage.</p>\n<p>— <em>Zien Hong Management</em></p>\n"
   }
 ]
